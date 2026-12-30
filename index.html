@@ -6,11 +6,11 @@
 <meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#07191f">
 <title>OCCA — Occupancy-Controlled Cooling Automation</title>
-<meta name="description" content="OCCA adjusts your AC to the number of people in the room and the humidity. Explore the tests, price and planned pilot.">
+<meta name="description" content="OCCA adjusts your AC to the number of people in the room and the humidity. See how it works and request a free two-week trial for your office or gym.">
 <link rel="icon" href="mark.svg">
 <link rel="preload" href="manrope.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=dd57563fb">
-<script defer src="site.js?v=565618103"></script>
+<link rel="stylesheet" href="style.css?v=c5ed437">
+<script defer src="site.js?v=ceb0bfe5"></script>
 </head>
 <body id="top">
 <a href="#main" class="skip">Skip to content</a>
@@ -19,8 +19,9 @@
 <a class="brand" href="#top" aria-label="OCCA home"><img alt="" width="36" height="36" src="mark.svg">OCCA</a>
 <button id="menu" class="interactive" aria-expanded="false" aria-controls="nav">Menu<span></span></button>
 <nav id="nav" aria-label="Main">
-<a href="#demo">The room</a><a href="#prototype">The device</a><a href="#business">Price</a><a href="#results">Testing</a><a href="#pilot">Pilot</a><a href="#team">Our story</a>
+<a href="#demo">Demo</a><a href="#prototype">How it works</a><a href="#business">Price</a><a href="#results">Savings</a><a href="#team">The team</a><a href="#evidence">Validation</a>
 </nav>
+<a class="signup" href="#pilot">Sign up <span aria-hidden="true">↗</span></a>
 </div>
 </header>
 <main id="main">
@@ -31,7 +32,7 @@
 <p>OCCA counts people and adjusts your AC to waste less electricity.</p>
 </div>
 <figure id="lab" data-state="2" data-mode="cool">
-<figcaption><span>Meeting room</span><small>Illustration</small></figcaption>
+<figcaption><span>Interactive demo</span> <small>Change the headcount to see the AC respond.</small></figcaption>
 <svg id="room" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
 <defs>
 <linearGradient id="slab" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#346066"/><stop offset="1" stop-color="#102c35" /></linearGradient>
@@ -122,18 +123,18 @@
 <g fill="none" stroke="#83b4b7" opacity=".6"><path d="M36 386L428 576 787 404" stroke-dasharray="3 8"/><path d="M30 376v16m-8 -8h16m390 184v16m-8 -8h16m351 -180v16m-8 -8h16"/></g>
 </g></svg>
 <div class="console"><div class="states interactive" role="group" aria-label="Room occupancy"><button aria-pressed="false">Empty</button><button aria-pressed="false">2 people</button><button aria-pressed="true">6 people</button></div>
-<button id="humidity" class="interactive" type="button" aria-pressed="false"><svg aria-hidden="true" width="16" height="20" viewBox="0 0 16 20"><path d="M8 2C6 5 2 9 2 12a6 6 0 0 0 12 0C14 9 10 5 8 2Z" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>High humidity<span aria-hidden="true"></span></button>
+
 </div>
 <div class="response" aria-live="polite" aria-atomic="true"><span class="readout">23°C</span><div><strong>Six people · Cooling</strong><p>A cooler setting for a full meeting room.</p></div></div>
 <noscript>The example uses 25°C for two people and 23°C for six.</noscript>
 </figure>
 <div id="why" class="moment">
 <h2>A meeting<br><em>winds down.</em></h2>
-<p>Six people become two. A motion sensor still sees movement, but OCCA sees a smaller group and raises the AC setting to avoid overcooling.</p>
+<p>Four people leave. A motion sensor still sees an occupied room. OCCA counts two people and raises the AC from 23°C to 25°C to avoid overcooling.</p>
 </div>
 <div id="empty" class="moment">
 <h2>Everyone<br><em>heads out.</em></h2>
-<p>Three minutes after everyone leaves, OCCA turns off the AC. Less wasted electricity can mean lower bills and fewer emissions.</p>
+<p>Three minutes after the last person leaves, OCCA turns the AC off. No more paying to cool an empty room. That saves electricity, lowers your bill and can reduce carbon emissions.</p>
 </div></div>
 </section>
 <section id="prototype" aria-label="OCCA v2 prototype">
@@ -158,92 +159,90 @@
 <p class="lead">A wide-angle camera counts people on the device. No internet needed. No images saved.</p>
 </div></div>
 <div class="beat" id="infrared"><div class="copy">
-<h2>Keep your<br><em>AC.</em></h2>
-<p class="lead">Two infrared LEDs send commands like your remote. No rewiring.</p>
+<h2>No new AC.<br><em>No rewiring.</em></h2>
+<p class="lead">OCCA sends infrared commands just like your remote. When humidity stays high, it switches the AC to dry mode.</p>
 <p class="compat">Tested so far on a Blue Star AC.</p>
 </div></div>
 <div class="beat" id="business"><div class="copy">
 <h2>OCCA<br><em>₹5,999</em></h2>
 <p class="tax">per unit before GST</p>
-<p class="lead">You could earn that back on your electricity bills in <strong>1–2 years.</strong></p>
-<p class="compat">Estimate for frequent AC use in offices and gyms. Payback varies with occupancy, running hours and your tariff.</p>
+<p class="return">Earn it back in <strong>18 months*</strong></p>
+<p class="compat">*Estimate at ₹334 in net electricity savings per month, before GST. Actual payback depends on AC use and your tariff.</p>
+<a class="trial-link" href="#pilot">Try it in your space <span aria-hidden="true">↓</span></a>
 </div></div>
 </div>
 </section>
 <section id="results" aria-labelledby="test-title">
-<div class="wrap">
-<div class="proof"><div><h2 id="test-title">Two tests at<br>Blue Star R&amp;D.</h2>
-<div class="finding">
-<p class="number">36.4<span>%</span></p>
-<p class="basis">less AC electricity in the metered v1 test</p>
-</div>
+<div class="wrap proof">
+<div>
+<h2 id="test-title"><span class="average">31%</span> average AC electricity savings across two tests at <em>Blue Star R&amp;D.</em></h2>
+<p class="result-note">September’s metered comparison showed <strong>36.4% electricity savings</strong>. November’s 25.6% used an estimated baseline.</p>
+<a class="test-proof" href="blue-star-validation.jpg" target="_blank" rel="noopener noreferrer">
+<img width="1556" height="2200" loading="lazy" src="blue-star-validation.jpg" alt="">
+<span><strong>Validated by Blue&nbsp;Star R&amp;D</strong>Read the signed letter · 20 Nov 2026</span><b aria-hidden="true">↗</b></a>
 </div>
 <div class="build" id="photograph">
 <div class="wall"><img src="occa-v2.jpg" width="960" height="1280" alt="Wall-mounted OCCA v2 prototype, with its camera lens, blue status display and power cable." loading="lazy"></div>
 <div class="photo-note">OCCA v2 <span>Wall-mounted prototype</span></div>
 </div>
-</div><details id="method"><summary>Compare both tests</summary>
-<table class="trials" aria-label="AC electricity in the two Blue Star tests">
-<thead><tr><th scope="col">AC use</th><th scope="col">24 Sep 2026 <span>OCCA v1</span></th><th scope="col">20 Nov 2026 <span>OCCA v2</span></th></tr></thead>
-<tbody>
-<tr><th scope="row">Duration</th><td>4 hours <span>per run</span></td><td>4.5 hours</td></tr>
-<tr><th scope="row">Without OCCA</th><td>4.78 kWh <span>measured</span></td><td>2.24 kWh <span>estimated</span></td></tr>
-<tr><th scope="row">With OCCA</th><td>3.04 kWh <span>measured</span></td><td>1.667 kWh <span>measured</span></td></tr>
-<tr><th scope="row">Reduction</th><td><strong>36.4%</strong> <span>measured</span></td><td><strong>25.6%</strong> <span>reported estimate</span></td></tr>
-</tbody>
-</table>
-<p class="source">In September, the same AC used 1.74 kWh less with OCCA than at a fixed 23°C. The two consecutive runs followed the same occupancy schedule at different times of day.</p>
-<p class="source">Blue Star’s signed validation letter reports the November estimate. Both results cover AC electricity only.</p>
-</details>
-<a class="record-link to-records" href="#evidence">View Blue Star’s signed letters <span aria-hidden="true">↓</span></a>
 </div>
 </section>
-
-
-<section id="pilot" class="wrap pilot" aria-labelledby="pilot-title">
+<section id="pilot" aria-labelledby="pilot-title">
+<div class="wrap invitation">
 <div>
-<h2 id="pilot-title">What could you save in your space?</h2>
+<h2 id="pilot-title">Try OCCA <em>free for two weeks.</em></h2>
+<p><strong>Run an office or gym?</strong> Compare one week of normal AC use with one week using OCCA. See your net savings in rupees at your electricity rate.</p>
+<a class="email" href="mailto:OCCA.business.mail@gmail.com">OCCA.business.mail@gmail.com</a>
 </div>
-<div class="text">
-<p>We’re planning a free two-week pilot for offices and gym chains. We’d meter the AC in one room for a week of normal use, then for a week with OCCA.</p>
-<p>After subtracting OCCA’s own electricity use, we’d use your tariff to show the savings in rupees.</p>
+<form id="trial" hidden>
+<h3>Sign up for a trial</h3>
+<label>Your name<input name="contact" autocomplete="name" maxlength="65" required pattern=".*\S.*" placeholder="Full name"></label>
+<label>Business name<input name="business" autocomplete="organization" maxlength="90" required pattern=".*\S.*" placeholder="Company or gym"></label>
+<div class="pair">
+<label>Space<select name="space" required><option value="">Choose one</option><option>Office</option><option>Gym</option></select></label>
+<label>City<input name="city" autocomplete="address-level2" maxlength="65" required pattern=".*\S.*" placeholder="City"></label>
 </div>
-</section>
-
-<section id="team" class="wrap team" aria-labelledby="story-title">
-<div class="story text">
-<p class="eyebrow"><i></i>Our story</p>
-<h2 id="story-title">The room emptied.<br><em>The AC kept going.</em></h2>
-<p>At a family gathering, Armaan noticed the AC struggling to cool a packed room. Hours later, the guests had gone. The AC was still running at the same setting.</p>
-<p>That evening left us with a question. If the number of people in a room changes, why should the cooling stay the same?</p>
-<p>An early sensor could tell us whether anyone was there. It couldn’t tell two people from twenty. That’s why Armaan tried counting people with a camera and processing each image on the device.</p>
-<p>We want every shared room to use only the cooling people need. We started with the ACs already on the wall, chose to keep images off the internet and want customers to see savings on their own meter before they buy.</p>
-</div>
-<div class="people-list">
-<h3>Meet the team</h3>
-<article><span aria-hidden="true">AM</span><div><h4>Armaan Murthy</h4><p>Armaan designed the hardware, wrote the control software and ran both electricity tests.</p></div></article>
-<article><span aria-hidden="true">SS</span><div><h4>Sarthak Sekhsaria</h4><p>Conrad team member. Profile coming soon.</p></div></article>
+<button class="signup" type="submit">Request free trial <span aria-hidden="true">↗</span></button>
+<p id="form-note" role="status">Opens your email app. Send the draft to request a trial.</p>
+<div id="backup" hidden><label>Copy your request if email didn’t open<textarea readonly rows="5"></textarea></label></div>
+</form>
+<noscript>Email us with your name, business, space and city to request a trial.</noscript>
 </div>
 </section>
-
-<section class="wrap records" id="evidence" aria-label="Validation and recognition">
-<div class="papers">
-<div class="text">
-<h2>Blue Star’s <em>letters.</em></h2>
-<p>Blue Star’s R&amp;D team validated the results of both AC tests. In December 2026, Blue Star endorsed OCCA and the business plan we’re building around it.</p>
-<a href="#results" class="record-link">See the test results <span aria-hidden="true">↑</span></a>
+<section id="team" class="wrap founders" aria-labelledby="team-title">
+<h2 id="team-title">Meet <em>the team.</em></h2>
+<div class="members">
+<article><div class="portrait"><img loading="lazy" src="iris-medal.jpg" width="1080" height="1420" alt="Armaan Murthy"></div><div><h3>Armaan Murthy</h3><p>Armaan designed the hardware, wrote the control software and ran both AC tests at Blue Star R&amp;D.</p></div></article>
+<article><div class="portrait" aria-hidden="true">SS</div><div><h3>Sarthak Sekhsaria</h3><p>Sarthak helped shape OCCA’s business plan for offices and gyms.</p></div></article>
 </div>
-<a class="scan" href="blue-star-validation.jpg" target="_blank" rel="noopener noreferrer" aria-label="Test validation · 20 Nov 2026. Open full-size image in a new tab">
-<img width="1556" height="2200" loading="lazy" decoding="async" src="blue-star-validation.jpg" alt="Blue Star’s signed results for the September comparison and the November trial with an estimated baseline.">
-<span>Test validation · 20 Nov 2026<b aria-hidden="true">↗</b></span></a>
+<div class="origin">
+<h3>The room emptied.<br><em>The AC kept going.</em></h3>
+<div class="text">
+<p>At a family gathering, Armaan watched the AC struggle to cool a packed room. Hours later, everyone had left. The AC was still running at the same setting.</p>
+<p>That evening got us thinking. Why cool a room for twenty when only two people are left? Our first sensor could tell whether someone was there. Counting people gave us a way to adjust the cooling as the room changed.</p>
+<p>We want shared spaces to use only the cooling they need. That means working with the AC already on the wall, keeping images private and showing customers the savings on their own meter.</p>
+</div></div>
+</section>
+<section class="wrap records" id="evidence" aria-labelledby="validation-title">
+<h2 id="validation-title">Validation.</h2>
+<div class="industry">
+<div>
+<p class="eyebrow"><i></i>Industry validation</p>
+<h3>Blue Star endorsed OCCA <em>and our business plan.</em></h3>
+<blockquote>“We also see merit in the business opportunity. Community spaces like offices, coaching centres and gyms often cool rooms that are empty or partly occupied, and this device allows them to save energy without replacing the air conditioners that are still within their useful life. <strong>We believe there is a real need for such a product and support the team’s plan to begin with pilots in offices.</strong>”</blockquote>
+<p class="attribution"><strong>Girish Hingorani</strong>Vice President, Marketing (Unitary Cooling Products) &amp; Corporate Communications, Blue Star Ltd.</p>
+</div>
 <a class="scan" href="blue-star-endorsement.jpg" target="_blank" rel="noopener noreferrer" aria-label="Endorsement · 26 Dec 2026. Open full-size image in a new tab">
 <img width="1555" height="2200" loading="lazy" decoding="async" src="blue-star-endorsement.jpg" alt="Girish Hingorani’s signed letter endorsing OCCA and the business Armaan and Sarthak are building.">
-<span>Endorsement · 26 Dec 2026<b aria-hidden="true">↗</b></span></a>
+<span>Full endorsement · 26 Dec 2026<b aria-hidden="true">↗</b></span></a>
+
 </div>
 <div class="honour">
 <div class="text">
-<h2>Silver at the <em>IRIS National Fair.</em></h2>
-<p>Armaan won a silver medal for OCCA at the 2026 IRIS National Fair in Ahmedabad.</p>
+<p class="eyebrow"><i></i>Technical recognition · IRIS, November 2026</p>
+<h3>Silver at the <em>IRIS National Fair.</em></h3>
+<p>Armaan won silver for OCCA in Ahmedabad. At IRIS, one of India’s premier student science fairs, teams from across the country compete for a chance to represent India at the International Science and Engineering Fair.</p>
+<a class="record-link" href="https://iris.exstemplar.com/" target="_blank" rel="noopener noreferrer">About IRIS <span aria-hidden="true">↗</span></a>
 </div>
 <a class="scan" href="iris-medal.jpg" target="_blank" rel="noopener noreferrer" aria-label="Armaan at IRIS. Open full-size image in a new tab">
 <img width="1080" height="1420" loading="lazy" decoding="async" src="iris-medal.jpg" alt="Armaan wearing his silver medal and holding the OCCA certificate at the fair.">

@@ -14,7 +14,8 @@ document.querySelector('header').addEventListener('focusout',event => {
   if (!event.currentTarget.contains(event.relatedTarget)) navigation(false);
 });
 // Anchor tracking uses the viewport height, including on wide screens.
-const sections = all('nav a').map(link=>[link,one(link.hash)]);
+const sections = all('nav a, header .signup').map(link=>[link,one(link.hash)]);
+sections.sort((a,b)=>a[1].compareDocumentPosition(b[1]) & Node.DOCUMENT_POSITION_FOLLOWING ? -1 : 1);
 let updating=false;
 function trackSection(){
   if(updating)return;
@@ -45,7 +46,6 @@ document.addEventListener('keydown',e=>{
 });
 // The example shows the current setpoint throughout, never an ambient reading.
 const buttons=all('.states button');
-const humidity=one('#humidity');
 const lab=one('#lab');
 const states=[
   ['OFF','Empty room · AC off','Three minutes after everyone leaves.'],
@@ -53,13 +53,10 @@ const states=[
   ['23°C','Six people · Cooling','A cooler setting for a full meeting room.']
 ];
 function updateRoom(i) {
-  const high=humidity.getAttribute('aria-pressed')==='true';
-  const dry=high && i!==0;
-  const [display,title,detail]=dry ?
-    ['DRY', (i===1?'Two':'Six')+' people · Dry mode','After 10 minutes at 65% humidity or higher.'] : states[i];
+  const [display,title,detail]=states[i];
   buttons.forEach((b,n)=>b.setAttribute('aria-pressed',String(n===i)));
   lab.dataset.state=i;
-  lab.dataset.mode=dry?'dry':i===0?'off':'cool';
+  lab.dataset.mode=i===0?'off':'cool';
   one('#unit-setting').textContent=display;
   one('.readout').textContent=display;
   one('.response strong').textContent=title;
@@ -67,10 +64,6 @@ function updateRoom(i) {
 
 }
 buttons.forEach((button,i)=>button.onclick=()=>updateRoom(i));
-humidity.onclick=()=>{
-  humidity.setAttribute('aria-pressed',String(humidity.getAttribute('aria-pressed')!=='true'));
-  updateRoom(Number(lab.dataset.state));
-};
 updateRoom(2);
 // Cross each meeting milestone once. Interacting with the controls takes
 // priority until the next milestone. The document always scrolls normally.
@@ -87,7 +80,7 @@ function followMeeting(){
  if(next===chapter)return;
  chapter=next;
  if(lab.matches(':focus-within')&&lab.querySelector(':focus-visible'))return;
- humidity.setAttribute('aria-pressed','false');
+
  updateRoom(next);
 }
 function requestMeeting(){
@@ -121,3 +114,30 @@ async function selectView(){
 motion.addEventListener('change',selectView);
 canvas.addEventListener('webglcontextrestored',selectView);
 selectView();
+
+// Keep trial details on this device until the visitor sends the email.
+const trial = one('#trial');
+const backup = one('#backup');
+const trialNote = one('#form-note');
+const hint = trialNote.textContent;
+trial.addEventListener('input', () => {
+  backup.hidden = true;
+  trialNote.textContent = hint;
+});
+trial.addEventListener('submit', event => {
+  event.preventDefault();
+  const fields = new FormData(trial);
+  const get = name => fields.get(name).trim();
+  const request = [
+    'Hello OCCA team,', '',
+    'I’d like to request a free two-week OCCA trial for our ' + get('space').toLowerCase() + '.',
+    'Business: ' + get('business'), 'City: ' + get('city'), '',
+    'Please reply to this email to arrange the trial.', '',
+    'Thank you,', get('contact')
+  ].join('\r\n');
+  one('#backup textarea').value = request;
+  backup.hidden = false;
+  trialNote.textContent = 'Send the draft in your email app to finish. If it didn’t open, email the text below to OCCA.business.mail@gmail.com.';
+  window.location.href = one('.email').href + '?subject=OCCA%20free%20trial%20request&body=' + encodeURIComponent(request);
+});
+trial.hidden = false;
