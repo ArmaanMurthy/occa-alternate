@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#07191f">
+<title>OCCA — Occupancy-Controlled Cooling Automation</title>
+<meta name="description" content="OCCA adjusts your AC to the number of people in the room and the humidity. Explore the tests, price and planned pilot.">
+<link rel="icon" href="mark.svg">
+<link rel="preload" href="manrope.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=dd57563fb">
+<script defer src="site.js?v=565618103"></script>
+</head>
+<body id="top">
+<a href="#main" class="skip">Skip to content</a>
+<header>
+<div class="wrap bar">
+<a class="brand" href="#top" aria-label="OCCA home"><img alt="" width="36" height="36" src="mark.svg">OCCA</a>
+<button id="menu" class="interactive" aria-expanded="false" aria-controls="nav">Menu<span></span></button>
+<nav id="nav" aria-label="Main">
+<a href="#demo">The room</a><a href="#prototype">The device</a><a href="#business">Price</a><a href="#results">Testing</a><a href="#pilot">Pilot</a><a href="#team">Our story</a>
+</nav>
+</div>
+</header>
+<main id="main">
+<section id="demo" aria-label="OCCA in a meeting room">
+<div class="theatre wrap">
+<div class="welcome">
+<h1>Cooling <br>that <em>counts.</em></h1>
+<p>OCCA counts people and adjusts your AC to waste less electricity.</p>
+</div>
+<figure id="lab" data-state="2" data-mode="cool">
+<figcaption><span>Meeting room</span><small>Illustration</small></figcaption>
+<svg id="room" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs>
+<linearGradient id="slab" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#346066"/><stop offset="1" stop-color="#102c35" /></linearGradient>
+<linearGradient id="tile" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#629696"/><stop offset="1" stop-color="#254956" /></linearGradient>
+<linearGradient id="clad" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#538689"/><stop offset="1" stop-color="#143743" /></linearGradient>
+<linearGradient id="desk" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f0e3c8"/><stop offset="1" stop-color="#ba9e78" /></linearGradient>
+<linearGradient id="wall" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#426e78"/><stop offset="1" stop-color="#173540" /></linearGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#93f0de"/><stop offset="1" stop-color="#287b8d" /></linearGradient>
+<linearGradient id="shell" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b1cac1"/><stop offset="1" stop-color="#45626d" /></linearGradient>
+<linearGradient id="ac" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fffef3"/><stop offset="1" stop-color="#c3dadb" /></linearGradient>
+<linearGradient id="coat" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffdea3"/><stop offset="1" stop-color="#d7894b" /></linearGradient>
+<linearGradient id="flow" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#80fff2"/><stop offset="1" stop-color="#72e1ff" stop-opacity="0"/></linearGradient>
+<radialGradient id="orb" cx=".31" cy=".25" r=".78"><stop stop-color="#fff8e4"/><stop offset=".6" stop-color="#ffda9e"/><stop offset="1" stop-color="#d9935b"/></radialGradient>
+<filter id="soft" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="8"/></filter>
+<pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse"><path d="M0 64V0H64" fill="none" stroke="#c4fff1" stroke-opacity=".32" stroke-width="1.2"/></pattern>
+<pattern id="slats" width="8" height="200" patternUnits="userSpaceOnUse"><path d="M0 0V200" stroke="#021e25" stroke-width="4" opacity=".45"/><path d="M2 0V200" stroke="#83c1b9" stroke-width="1" opacity=".5"/></pattern>
+<g id="chairBase" stroke-linecap="round">
+<ellipse cy="3" rx="36" ry="15" fill="#071c29" opacity=".53" filter="url(#soft)"/>
+<path d="M-19 8L17 -7M-16 -8L16 8M0 0V-23" stroke="#96b1ba" stroke-width="4"/>
+<path d="M-28 -19L-26 -25 0 -37 28 -23V-18L0 -3Z" fill="#29404d"/>
+<path d="M-28 -24L0 -38 28 -24 0 -10Z" fill="url(#shell)" stroke="#b7d8d7"/>
+</g>
+<path id="rest" d="M-1 -14L0 -57Q0 -63 6 -61L28 -50Q32 -48 31 -42L28 -22 3 -10Z" fill="url(#shell)" stroke="#9fb9be" stroke-width="1.5"/>
+<g id="human">
+<ellipse cy="-38" rx="23" ry="36" fill="#ffc472" opacity=".32" filter="url(#soft)"/>
+<path d="M-16 -22V-42Q-16 -58 0 -58Q16 -58 16 -43V-22Q3 -10 -16 -22" fill="url(#coat)"/>
+<circle cy="-72" r="13" fill="url(#orb)"/>
+<path d="M10 -42L17 -29 31 -35" fill="none" stroke="#ffd9a6" stroke-width="8" stroke-linecap="round"/>
+</g>
+<g id="plant"><ellipse cy="2" rx="30" ry="9" fill="#082834" opacity=".5" filter="url(#soft)"/>
+<path d="M-19 -34L-15 -4Q0 8 15 -4L19 -34" fill="url(#ac)"/><ellipse cy="-34" rx="19" ry="8" fill="#153944" stroke="#d0eee3" stroke-width="2"/>
+<path transform="translate(0 -34) rotate(-60)" d="M0 0Q-17 -30 0 -50Q14 -20 0 0" fill="#3c8881"/><path transform="translate(0 -34) rotate(-37)" d="M0 0Q-17 -30 0 -62Q14 -20 0 0" fill="#6ec3a7"/><path transform="translate(0 -34) rotate(-16)" d="M0 0Q-17 -30 0 -50Q14 -20 0 0" fill="#89d7ae"/><path transform="translate(0 -34) rotate(5)" d="M0 0Q-17 -30 0 -62Q14 -20 0 0" fill="#3c8881"/><path transform="translate(0 -34) rotate(31)" d="M0 0Q-17 -30 0 -50Q14 -20 0 0" fill="#6ec3a7"/><path transform="translate(0 -34) rotate(52)" d="M0 0Q-17 -30 0 -62Q14 -20 0 0" fill="#89d7ae"/></g>
+</defs>
+<g stroke-linejoin="round">
+<path d="M46 377L431 565 778 397 394 213Z" stroke="#488985" stroke-width="4" fill="#072733" filter="url(#soft)"/>
+<path d="M46 357V377L430 562 776 396V376L393 192Z" fill="url(#slab)" stroke="#589897"/>
+<path d="M430 540V562L776 396V376Z" fill="#163a47"/>
+<path d="M46 357L430 542 776 376" stroke="#8fe5da" stroke-width="4" fill="none"/>
+<g transform="matrix(1 .48 -1 .48 392 191)">
+<path d="M0 0H384V346H0Z" fill="url(#tile)"/><path d="M0 0H384V346H0Z" fill="url(#grid)"/>
+<rect x="26" y="48" width="332" height="240" rx="7" fill="#153643" stroke="#6c9596"/><rect x="32" y="54" width="320" height="228" rx="6" fill="#214859" stroke="#577f80"/>
+</g>
+<g transform="matrix(1 .48 0 1 392 191)">
+<path d="M0 0V-164H384V0Z" fill="url(#wall)" stroke="#87b8b3"/>
+<path d="M0 -164H384L375 -173H-9Z" fill="#729b9a"/>
+<path d="M286 0V-163H384V0Z" fill="url(#slats)"/>
+<path d="M0 -155H381" stroke="#baffee" stroke-width="4" opacity=".47"/>
+<path d="M0 -3H383" stroke="#062634" stroke-width="6"/>
+<rect x="49" y="-127" width="188" height="77" rx="8" fill="#071a2a" opacity=".48" filter="url(#soft)"/>
+<rect x="54" y="-149" width="184" height="57" rx="6" fill="#7895a1"/>
+<path d="M54 -148L38 -140V-83L54 -92M38 -141L54 -149H238L223 -141Z" fill="#cce1e1"/>
+<rect x="37" y="-141" width="186" height="57" rx="5" fill="url(#ac)" stroke="#e6ffff"/>
+<rect x="44" y="-100" width="170" height="11" rx="3" fill="#123643"/>
+<path d="M45 -96H214" stroke="#90c5c4" stroke-width="2"/>
+<text id="unit-setting" x="128" y="-108" font-size="27" font-family="Manrope, sans-serif" font-weight="750" text-anchor="middle" fill="#07383c">23°C</text>
+<circle class="air" cx="202" cy="-119" r="4" fill="#008073"/>
+<path d="M285 -157V-9" stroke="#e9d8a2" stroke-width="3"/>
+</g>
+<g transform="matrix(1 -.48 0 1 46 357)">
+<rect y="-164" width="346" height="164" fill="url(#clad)" stroke="#88c9c2"/>
+<path d="M0 -164L-9 -173H337L346 -164Z" fill="#94bfbc"/>
+<rect x="8" y="-154" width="330" height="143" fill="#102f42"/>
+<rect x="10" y="-32" width="15" height="21" fill="#246473" opacity=".53"/><rect x="26" y="-49" width="15" height="38" fill="#246473" opacity=".53"/><rect x="42" y="-66" width="15" height="55" fill="#246473" opacity=".53"/><rect x="58" y="-83" width="15" height="72" fill="#246473" opacity=".53"/><rect x="74" y="-38" width="15" height="27" fill="#246473" opacity=".53"/><rect x="90" y="-55" width="15" height="44" fill="#246473" opacity=".53"/><rect x="106" y="-72" width="15" height="61" fill="#246473" opacity=".53"/><rect x="122" y="-89" width="15" height="78" fill="#246473" opacity=".53"/><rect x="138" y="-44" width="15" height="33" fill="#246473" opacity=".53"/><rect x="154" y="-61" width="15" height="50" fill="#246473" opacity=".53"/><rect x="170" y="-78" width="15" height="67" fill="#246473" opacity=".53"/><rect x="186" y="-33" width="15" height="22" fill="#246473" opacity=".53"/><rect x="202" y="-50" width="15" height="39" fill="#246473" opacity=".53"/><rect x="218" y="-67" width="15" height="56" fill="#246473" opacity=".53"/><rect x="234" y="-84" width="15" height="73" fill="#246473" opacity=".53"/><rect x="250" y="-39" width="15" height="28" fill="#246473" opacity=".53"/><rect x="266" y="-56" width="15" height="45" fill="#246473" opacity=".53"/><rect x="282" y="-73" width="15" height="62" fill="#246473" opacity=".53"/><rect x="298" y="-90" width="15" height="79" fill="#246473" opacity=".53"/><rect x="314" y="-45" width="15" height="34" fill="#246473" opacity=".53"/>
+<rect x="15" y="-17" width="3.5" height="3.8" fill="#acdce7" opacity=".63"/><rect x="86" y="-34" width="3.5" height="3.8" fill="#ffe4a3" opacity=".63"/><rect x="157" y="-28" width="3.5" height="3.8" fill="#acdce7" opacity=".63"/><rect x="228" y="-22" width="3.5" height="3.8" fill="#ffe4a3" opacity=".63"/><rect x="299" y="-39" width="3.5" height="3.8" fill="#acdce7" opacity=".63"/><rect x="54" y="-33" width="3.5" height="3.8" fill="#ffe4a3" opacity=".63"/><rect x="125" y="-27" width="3.5" height="3.8" fill="#acdce7" opacity=".63"/><rect x="196" y="-21" width="3.5" height="3.8" fill="#ffe4a3" opacity=".63"/><rect x="267" y="-38" width="3.5" height="3.8" fill="#acdce7" opacity=".63"/><rect x="22" y="-32" width="3.5" height="3.8" fill="#ffe4a3" opacity=".63"/><rect x="93" y="-26" width="3.5" height="3.8" fill="#acdce7" opacity=".63"/><rect x="164" y="-20" width="3.5" height="3.8" fill="#ffe4a3" opacity=".63"/><rect x="235" y="-37" width="3.5" height="3.8" fill="#acdce7" opacity=".63"/><rect x="306" y="-31" width="3.5" height="3.8" fill="#ffe4a3" opacity=".63"/><rect x="61" y="-25" width="3.5" height="3.8" fill="#acdce7" opacity=".63"/><rect x="132" y="-19" width="3.5" height="3.8" fill="#ffe4a3" opacity=".63"/><rect x="203" y="-36" width="3.5" height="3.8" fill="#acdce7" opacity=".63"/><rect x="274" y="-30" width="3.5" height="3.8" fill="#ffe4a3" opacity=".63"/><rect x="29" y="-24" width="3.5" height="3.8" fill="#acdce7" opacity=".63"/><rect x="100" y="-18" width="3.5" height="3.8" fill="#ffe4a3" opacity=".63"/><rect x="171" y="-35" width="3.5" height="3.8" fill="#acdce7" opacity=".63"/><rect x="242" y="-29" width="3.5" height="3.8" fill="#ffe4a3" opacity=".63"/><rect x="313" y="-23" width="3.5" height="3.8" fill="#acdce7" opacity=".63"/><rect x="68" y="-17" width="3.5" height="3.8" fill="#ffe4a3" opacity=".63"/><rect x="139" y="-34" width="3.5" height="3.8" fill="#acdce7" opacity=".63"/><rect x="210" y="-28" width="3.5" height="3.8" fill="#ffe4a3" opacity=".63"/><rect x="281" y="-22" width="3.5" height="3.8" fill="#acdce7" opacity=".63"/><rect x="36" y="-39" width="3.5" height="3.8" fill="#ffe4a3" opacity=".63"/><rect x="107" y="-33" width="3.5" height="3.8" fill="#acdce7" opacity=".63"/><rect x="178" y="-27" width="3.5" height="3.8" fill="#ffe4a3" opacity=".63"/><rect x="249" y="-21" width="3.5" height="3.8" fill="#acdce7" opacity=".63"/><rect x="320" y="-38" width="3.5" height="3.8" fill="#ffe4a3" opacity=".63"/><rect x="75" y="-32" width="3.5" height="3.8" fill="#acdce7" opacity=".63"/><rect x="146" y="-26" width="3.5" height="3.8" fill="#ffe4a3" opacity=".63"/><rect x="217" y="-20" width="3.5" height="3.8" fill="#acdce7" opacity=".63"/><rect x="288" y="-37" width="3.5" height="3.8" fill="#ffe4a3" opacity=".63"/><rect x="43" y="-31" width="3.5" height="3.8" fill="#acdce7" opacity=".63"/><rect x="114" y="-25" width="3.5" height="3.8" fill="#ffe4a3" opacity=".63"/><rect x="185" y="-19" width="3.5" height="3.8" fill="#acdce7" opacity=".63"/><rect x="256" y="-36" width="3.5" height="3.8" fill="#ffe4a3" opacity=".63"/><rect x="327" y="-30" width="3.5" height="3.8" fill="#acdce7" opacity=".63"/><rect x="82" y="-24" width="3.5" height="3.8" fill="#ffe4a3" opacity=".63"/><rect x="153" y="-18" width="3.5" height="3.8" fill="#acdce7" opacity=".63"/><rect x="224" y="-35" width="3.5" height="3.8" fill="#ffe4a3" opacity=".63"/><rect x="295" y="-29" width="3.5" height="3.8" fill="#acdce7" opacity=".63"/><rect x="50" y="-23" width="3.5" height="3.8" fill="#ffe4a3" opacity=".63"/><rect x="121" y="-17" width="3.5" height="3.8" fill="#acdce7" opacity=".63"/><rect x="192" y="-34" width="3.5" height="3.8" fill="#ffe4a3" opacity=".63"/><rect x="263" y="-28" width="3.5" height="3.8" fill="#acdce7" opacity=".63"/><rect x="18" y="-22" width="3.5" height="3.8" fill="#ffe4a3" opacity=".63"/><rect x="89" y="-39" width="3.5" height="3.8" fill="#acdce7" opacity=".63"/><rect x="160" y="-33" width="3.5" height="3.8" fill="#ffe4a3" opacity=".63"/><rect x="231" y="-27" width="3.5" height="3.8" fill="#acdce7" opacity=".63"/><rect x="302" y="-21" width="3.5" height="3.8" fill="#ffe4a3" opacity=".63"/><rect x="57" y="-38" width="3.5" height="3.8" fill="#acdce7" opacity=".63"/><rect x="128" y="-32" width="3.5" height="3.8" fill="#ffe4a3" opacity=".63"/><rect x="199" y="-26" width="3.5" height="3.8" fill="#acdce7" opacity=".63"/><rect x="270" y="-20" width="3.5" height="3.8" fill="#ffe4a3" opacity=".63"/><rect x="25" y="-37" width="3.5" height="3.8" fill="#acdce7" opacity=".63"/><rect x="96" y="-31" width="3.5" height="3.8" fill="#ffe4a3" opacity=".63"/><rect x="167" y="-25" width="3.5" height="3.8" fill="#acdce7" opacity=".63"/><rect x="238" y="-19" width="3.5" height="3.8" fill="#ffe4a3" opacity=".63"/><rect x="309" y="-36" width="3.5" height="3.8" fill="#acdce7" opacity=".63"/><rect x="64" y="-30" width="3.5" height="3.8" fill="#ffe4a3" opacity=".63"/><rect x="135" y="-24" width="3.5" height="3.8" fill="#acdce7" opacity=".63"/>
+<rect x="8" y="-154" width="330" height="143" fill="url(#glass)" opacity=".26"/>
+<path d="M40 -154L123 -11H166L83 -154ZM99 -154L181 -11H189L107 -154Z" fill="#d7fffc" opacity=".1"/>
+<path d="M89 -154V-11M173 -154V-11M255 -154V-11" stroke="#7cb6bd" stroke-width="6"/>
+<path d="M8 -8H339" stroke="#8aded8" stroke-width="3"/>
+<path d="M9 -158H335" stroke="#8feee0" stroke-width="2"/>
+</g>
+<use href="#plant" x="390" y="230"/><use href="#plant" x="132" y="347"/>
+<g transform="translate(262 177) skewY(-25.64)"><rect x="-25" y="-16" width="50" height="33" rx="5" fill="#041a28" stroke="#a9d3d2" stroke-width="2"/><circle cx="-11" r="8" fill="#183e54" stroke="#93cbc9"/><circle cx="-12" cy="-2" r="3" fill="#8dfbf4"/><rect x="3" y="-8" width="16" height="9" rx="1" fill="#61dbfc"/><path d="M8 16V81" stroke="#9cb8bd" stroke-width="2"/></g>
+
+<g transform="translate(387 278.84000000000003) scale(-1 1)"><use href="#chairBase"/><use href="#rest" transform="scale(-1 1)"/><use href="#human" class="people extra"/></g><g transform="translate(489 327.79999999999995) scale(-1 1)"><use href="#chairBase"/><use href="#rest" transform="scale(-1 1)"/><use href="#human" class="people"/></g><g transform="translate(591 376.76) scale(-1 1)"><use href="#chairBase"/><use href="#rest" transform="scale(-1 1)"/><use href="#human" class="people extra"/></g>
+<g transform="matrix(1 .48 -1 .48 392 191)">
+<rect x="48" y="115" width="287" height="111" rx="16" opacity=".5" fill="#0b2231"/>
+<path d="M68 132h19v77h-19Z" fill="#102735" transform="translate(5 5)"/><path d="M68 132v77l-41 -41v-77Z" fill="#795d4b"/><path d="M68 209h19l-41 -41h-19Z" fill="#a57d58"/><path d="M303 132h19v77h-19Z" fill="#102735" transform="translate(5 5)"/><path d="M303 132v77l-41 -41v-77Z" fill="#795d4b"/><path d="M303 209h19l-41 -41h-19Z" fill="#a57d58"/>
+<g transform="translate(-42 -42)">
+<rect x="45" y="120" width="292" height="104" rx="11" fill="#8b7057"/><rect x="40" y="115" width="292" height="104" rx="11" fill="url(#desk)" stroke="#fcf2db" stroke-width="2"/>
+<path d="M55 167H316" stroke="#a88a68" stroke-width="1.4"/>
+<rect x="72" y="129" rx="3" width="34" height="22" fill="#475f65"/><path d="M72 151l-10 -12h35l9 12Z" fill="#2b4249"/><circle cx="84" cy="145" r="2" fill="#f2eddd"/><rect x="73" y="180" width="27" height="21" rx="1" fill="#fffbec"/><path d="M77 185h18m-18 4h12m-12 4h16" stroke="#a7a99d" stroke-width="1.8"/><rect x="174" y="129" rx="3" width="34" height="22" fill="#475f65"/><path d="M174 151l-10 -12h35l9 12Z" fill="#2b4249"/><circle cx="186" cy="145" r="2" fill="#f2eddd"/><rect x="175" y="180" width="27" height="21" rx="1" fill="#fffbec"/><path d="M179 185h18m-18 4h12m-12 4h16" stroke="#a7a99d" stroke-width="1.8"/><rect x="276" y="129" rx="3" width="34" height="22" fill="#475f65"/><path d="M276 151l-10 -12h35l9 12Z" fill="#2b4249"/><circle cx="288" cy="145" r="2" fill="#f2eddd"/><rect x="277" y="180" width="27" height="21" rx="1" fill="#fffbec"/><path d="M281 185h18m-18 4h12m-12 4h16" stroke="#a7a99d" stroke-width="1.8"/>
+</g></g>
+<g transform="translate(238 350.36) scale(1 1)"><use href="#chairBase"/><use href="#human" class="people extra"/><use href="#rest" transform="scale(-1 1)"/></g><g transform="translate(340 399.32) scale(1 1)"><use href="#chairBase"/><use href="#human" class="people"/><use href="#rest" transform="scale(-1 1)"/></g><g transform="translate(442 448.28) scale(1 1)"><use href="#chairBase"/><use href="#human" class="people extra"/><use href="#rest" transform="scale(-1 1)"/></g>
+<use href="#plant" x="687" y="383"/>
+<g class="air" fill="none" stroke-linecap="round">
+<path d="M440 124C402 146 368 192 316 315" stroke="url(#flow)" opacity=".27" stroke-width="11"/><path d="M440 124C402 146 368 192 316 315" stroke="url(#flow)" stroke-width="2.2" stroke-dasharray="6 22" class="gust"/><path d="M457 132.16C419 154.16 385 200.16 338 323.15999999999997" stroke="url(#flow)" opacity=".27" stroke-width="11"/><path d="M457 132.16C419 154.16 385 200.16 338 323.15999999999997" stroke="url(#flow)" stroke-width="2.2" stroke-dasharray="6 22" class="gust"/><path d="M474 140.32C436 162.32 402 208.32 360 331.32" stroke="url(#flow)" opacity=".27" stroke-width="11"/><path d="M474 140.32C436 162.32 402 208.32 360 331.32" stroke="url(#flow)" stroke-width="2.2" stroke-dasharray="6 22" class="gust"/><path d="M491 148.48C453 170.48 419 216.48 382 339.48" stroke="url(#flow)" opacity=".27" stroke-width="11"/><path d="M491 148.48C453 170.48 419 216.48 382 339.48" stroke="url(#flow)" stroke-width="2.2" stroke-dasharray="6 22" class="gust"/><path d="M508 156.64C470 178.64 436 224.64 404 347.64" stroke="url(#flow)" opacity=".27" stroke-width="11"/><path d="M508 156.64C470 178.64 436 224.64 404 347.64" stroke="url(#flow)" stroke-width="2.2" stroke-dasharray="6 22" class="gust"/><path d="M525 164.8C487 186.8 453 232.8 426 355.8" stroke="url(#flow)" opacity=".27" stroke-width="11"/><path d="M525 164.8C487 186.8 453 232.8 426 355.8" stroke="url(#flow)" stroke-width="2.2" stroke-dasharray="6 22" class="gust"/><path d="M542 172.96C504 194.96 470 240.96 448 363.96000000000004" stroke="url(#flow)" opacity=".27" stroke-width="11"/><path d="M542 172.96C504 194.96 470 240.96 448 363.96000000000004" stroke="url(#flow)" stroke-width="2.2" stroke-dasharray="6 22" class="gust"/><path d="M559 181.12C521 203.12 487 249.12 470 372.12" stroke="url(#flow)" opacity=".27" stroke-width="11"/><path d="M559 181.12C521 203.12 487 249.12 470 372.12" stroke="url(#flow)" stroke-width="2.2" stroke-dasharray="6 22" class="gust"/><path d="M576 189.28C538 211.28 504 257.28 492 380.28" stroke="url(#flow)" opacity=".27" stroke-width="11"/><path d="M576 189.28C538 211.28 504 257.28 492 380.28" stroke="url(#flow)" stroke-width="2.2" stroke-dasharray="6 22" class="gust"/><path d="M593 197.44C555 219.44 521 265.44 514 388.44" stroke="url(#flow)" opacity=".27" stroke-width="11"/><path d="M593 197.44C555 219.44 521 265.44 514 388.44" stroke="url(#flow)" stroke-width="2.2" stroke-dasharray="6 22" class="gust"/>
+</g>
+<g fill="none" stroke="#83b4b7" opacity=".6"><path d="M36 386L428 576 787 404" stroke-dasharray="3 8"/><path d="M30 376v16m-8 -8h16m390 184v16m-8 -8h16m351 -180v16m-8 -8h16"/></g>
+</g></svg>
+<div class="console"><div class="states interactive" role="group" aria-label="Room occupancy"><button aria-pressed="false">Empty</button><button aria-pressed="false">2 people</button><button aria-pressed="true">6 people</button></div>
+<button id="humidity" class="interactive" type="button" aria-pressed="false"><svg aria-hidden="true" width="16" height="20" viewBox="0 0 16 20"><path d="M8 2C6 5 2 9 2 12a6 6 0 0 0 12 0C14 9 10 5 8 2Z" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>High humidity<span aria-hidden="true"></span></button>
+</div>
+<div class="response" aria-live="polite" aria-atomic="true"><span class="readout">23°C</span><div><strong>Six people · Cooling</strong><p>A cooler setting for a full meeting room.</p></div></div>
+<noscript>The example uses 25°C for two people and 23°C for six.</noscript>
+</figure>
+<div id="why" class="moment">
+<h2>A meeting<br><em>winds down.</em></h2>
+<p>Six people become two. A motion sensor still sees movement, but OCCA sees a smaller group and raises the AC setting to avoid overcooling.</p>
+</div>
+<div id="empty" class="moment">
+<h2>Everyone<br><em>heads out.</em></h2>
+<p>Three minutes after everyone leaves, OCCA turns off the AC. Less wasted electricity can mean lower bills and fewer emissions.</p>
+</div></div>
+</section>
+<section id="prototype" aria-label="OCCA v2 prototype">
+<div class="pin">
+<figure class="viewer">
+<div id="aura" aria-hidden="true"><div class="halo"></div><div class="halo"></div><div class="halo"></div></div>
+<div class="render">
+<div class="shadow"></div>
+<img id="still" width="960" height="1280" fetchpriority="high" src="occa-v2.jpg" alt="Wall-mounted OCCA v2 prototype with a camera on the left, blue screen on the right, a humidity sensor on top and two infrared emitters below the screen.">
+<canvas id="model" aria-label="Interactive 3D model of OCCA v2. Scroll to see the camera and infrared LEDs." role="img"></canvas>
+<svg id="focus" aria-hidden="true" viewBox="-100 -100 200 200"><circle r="91" fill="none" stroke="currentColor" stroke-width=".65" opacity=".6"/><path d="M-85 -35A92 92 0 0 1 -35 -85M35 -85A92 92 0 0 1 85 -35M85 35A92 92 0 0 1 35 85M-35 85A92 92 0 0 1 -85 35" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+</div>
+<figcaption><span>OCCA</span><span id="medium">Prototype photograph</span></figcaption>
+<div class="chapters" role="group" aria-label="Explore OCCA">
+<a href="#camera" aria-current="step">Camera</a><a href="#infrared">Infrared</a><a href="#business">OCCA</a>
+</div>
+</figure>
+</div>
+<div class="wrap narrative">
+<div class="beat" id="camera"><div class="copy">
+<h2>Inside<br><em>OCCA.</em></h2>
+<p class="lead">A wide-angle camera counts people on the device. No internet needed. No images saved.</p>
+</div></div>
+<div class="beat" id="infrared"><div class="copy">
+<h2>Keep your<br><em>AC.</em></h2>
+<p class="lead">Two infrared LEDs send commands like your remote. No rewiring.</p>
+<p class="compat">Tested so far on a Blue Star AC.</p>
+</div></div>
+<div class="beat" id="business"><div class="copy">
+<h2>OCCA<br><em>₹5,999</em></h2>
+<p class="tax">per unit before GST</p>
+<p class="lead">You could earn that back on your electricity bills in <strong>1–2 years.</strong></p>
+<p class="compat">Estimate for frequent AC use in offices and gyms. Payback varies with occupancy, running hours and your tariff.</p>
+</div></div>
+</div>
+</section>
+<section id="results" aria-labelledby="test-title">
+<div class="wrap">
+<div class="proof"><div><h2 id="test-title">Two tests at<br>Blue Star R&amp;D.</h2>
+<div class="finding">
+<p class="number">36.4<span>%</span></p>
+<p class="basis">less AC electricity in the metered v1 test</p>
+</div>
+</div>
+<div class="build" id="photograph">
+<div class="wall"><img src="occa-v2.jpg" width="960" height="1280" alt="Wall-mounted OCCA v2 prototype, with its camera lens, blue status display and power cable." loading="lazy"></div>
+<div class="photo-note">OCCA v2 <span>Wall-mounted prototype</span></div>
+</div>
+</div><details id="method"><summary>Compare both tests</summary>
+<table class="trials" aria-label="AC electricity in the two Blue Star tests">
+<thead><tr><th scope="col">AC use</th><th scope="col">24 Sep 2026 <span>OCCA v1</span></th><th scope="col">20 Nov 2026 <span>OCCA v2</span></th></tr></thead>
+<tbody>
+<tr><th scope="row">Duration</th><td>4 hours <span>per run</span></td><td>4.5 hours</td></tr>
+<tr><th scope="row">Without OCCA</th><td>4.78 kWh <span>measured</span></td><td>2.24 kWh <span>estimated</span></td></tr>
+<tr><th scope="row">With OCCA</th><td>3.04 kWh <span>measured</span></td><td>1.667 kWh <span>measured</span></td></tr>
+<tr><th scope="row">Reduction</th><td><strong>36.4%</strong> <span>measured</span></td><td><strong>25.6%</strong> <span>reported estimate</span></td></tr>
+</tbody>
+</table>
+<p class="source">In September, the same AC used 1.74 kWh less with OCCA than at a fixed 23°C. The two consecutive runs followed the same occupancy schedule at different times of day.</p>
+<p class="source">Blue Star’s signed validation letter reports the November estimate. Both results cover AC electricity only.</p>
+</details>
+<a class="record-link to-records" href="#evidence">View Blue Star’s signed letters <span aria-hidden="true">↓</span></a>
+</div>
+</section>
+
+
+<section id="pilot" class="wrap pilot" aria-labelledby="pilot-title">
+<div>
+<h2 id="pilot-title">What could you save in your space?</h2>
+</div>
+<div class="text">
+<p>We’re planning a free two-week pilot for offices and gym chains. We’d meter the AC in one room for a week of normal use, then for a week with OCCA.</p>
+<p>After subtracting OCCA’s own electricity use, we’d use your tariff to show the savings in rupees.</p>
+</div>
+</section>
+
+<section id="team" class="wrap team" aria-labelledby="story-title">
+<div class="story text">
+<p class="eyebrow"><i></i>Our story</p>
+<h2 id="story-title">The room emptied.<br><em>The AC kept going.</em></h2>
+<p>At a family gathering, Armaan noticed the AC struggling to cool a packed room. Hours later, the guests had gone. The AC was still running at the same setting.</p>
+<p>That evening left us with a question. If the number of people in a room changes, why should the cooling stay the same?</p>
+<p>An early sensor could tell us whether anyone was there. It couldn’t tell two people from twenty. That’s why Armaan tried counting people with a camera and processing each image on the device.</p>
+<p>We want every shared room to use only the cooling people need. We started with the ACs already on the wall, chose to keep images off the internet and want customers to see savings on their own meter before they buy.</p>
+</div>
+<div class="people-list">
+<h3>Meet the team</h3>
+<article><span aria-hidden="true">AM</span><div><h4>Armaan Murthy</h4><p>Armaan designed the hardware, wrote the control software and ran both electricity tests.</p></div></article>
+<article><span aria-hidden="true">SS</span><div><h4>Sarthak Sekhsaria</h4><p>Conrad team member. Profile coming soon.</p></div></article>
+</div>
+</section>
+
+<section class="wrap records" id="evidence" aria-label="Validation and recognition">
+<div class="papers">
+<div class="text">
+<h2>Blue Star’s <em>letters.</em></h2>
+<p>Blue Star’s R&amp;D team validated the results of both AC tests. In December 2026, Blue Star endorsed OCCA and the business plan we’re building around it.</p>
+<a href="#results" class="record-link">See the test results <span aria-hidden="true">↑</span></a>
+</div>
+<a class="scan" href="blue-star-validation.jpg" target="_blank" rel="noopener noreferrer" aria-label="Test validation · 20 Nov 2026. Open full-size image in a new tab">
+<img width="1556" height="2200" loading="lazy" decoding="async" src="blue-star-validation.jpg" alt="Blue Star’s signed results for the September comparison and the November trial with an estimated baseline.">
+<span>Test validation · 20 Nov 2026<b aria-hidden="true">↗</b></span></a>
+<a class="scan" href="blue-star-endorsement.jpg" target="_blank" rel="noopener noreferrer" aria-label="Endorsement · 26 Dec 2026. Open full-size image in a new tab">
+<img width="1555" height="2200" loading="lazy" decoding="async" src="blue-star-endorsement.jpg" alt="Girish Hingorani’s signed letter endorsing OCCA and the business Armaan and Sarthak are building.">
+<span>Endorsement · 26 Dec 2026<b aria-hidden="true">↗</b></span></a>
+</div>
+<div class="honour">
+<div class="text">
+<h2>Silver at the <em>IRIS National Fair.</em></h2>
+<p>Armaan won a silver medal for OCCA at the 2026 IRIS National Fair in Ahmedabad.</p>
+</div>
+<a class="scan" href="iris-medal.jpg" target="_blank" rel="noopener noreferrer" aria-label="Armaan at IRIS. Open full-size image in a new tab">
+<img width="1080" height="1420" loading="lazy" decoding="async" src="iris-medal.jpg" alt="Armaan wearing his silver medal and holding the OCCA certificate at the fair.">
+<span>Armaan at IRIS<b aria-hidden="true">↗</b></span></a>
+<a class="scan" href="iris-silver.jpg" target="_blank" rel="noopener noreferrer" aria-label="Silver medal certificate. Open full-size image in a new tab">
+<img width="2200" height="1517" loading="lazy" decoding="async" src="iris-silver.jpg" alt="IRIS National Fair silver medal certificate awarded to Armaan Murthy for Occupancy Controlled Cooling Automation.">
+<span>Silver medal certificate<b aria-hidden="true">↗</b></span></a>
+</div>
+</section>
+</main>
+<footer><div class="wrap"><a class="brand" aria-label="OCCA home" href="#top"><img alt="" width="31" height="31" src="mark.svg">OCCA</a>
+<span>Occupancy-Controlled Cooling Automation <b>·</b> Conrad Challenge 2026–27 <b>·</b> Energy &amp; Environment</span><a href="#top">Back to top</a></div></footer>
+</body></html>
